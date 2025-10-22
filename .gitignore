@@ -1,0 +1,6 @@
+# API anahtarlarını ve hassas bilgileri gizle
+.streamlit/secrets.toml
+.env
+
+# Sanal ortamlar (Python venv)
+venv/
